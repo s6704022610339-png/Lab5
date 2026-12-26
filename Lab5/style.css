@@ -1,0 +1,31 @@
+body{
+    background-color:#FF9999;
+    font-family: Tahoma, sans-serif;
+}
+h1{
+    color:#FFFF99;
+    font-size: 40px;
+    text-align: center;
+}
+.name{
+    
+    color: #FFFF66;
+}
+#title{
+        color: #FFFF66;
+    }
+img{
+    border: 3px solid #FF66CC ;
+    border-radius: 15px;
+    margin: 20px; /*margin: 20px; */
+    box-shadow: 5px 5px 10px #FF6666	;
+    background-color: #FF99CC;
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+img:hover{
+    border-color: #FFFF99;
+    transform: scale(1.1);
+}
